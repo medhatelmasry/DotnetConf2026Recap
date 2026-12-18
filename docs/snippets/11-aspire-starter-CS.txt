@@ -1,0 +1,3 @@
+aspire new aspire-starter -o StarterCS
+cd StarterCS
+aspire run

@@ -1,0 +1,3 @@
+aspire new aspire-ts-starter -o StarterJS
+StarterJS
+aspire run

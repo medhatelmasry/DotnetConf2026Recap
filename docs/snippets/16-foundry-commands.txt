@@ -1,0 +1,7 @@
+foundry server start
+foundry model list
+foundry model download nemotron-speech-streaming-en-0.6b
+foundry cache list
+foundry model load nemotron-speech-streaming-en-0.6b
+foundry cache list
+foundry model info

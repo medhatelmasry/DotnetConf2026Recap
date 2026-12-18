@@ -1,0 +1,29 @@
+{
+  "appHost": {
+    "path": "apphost.mts",
+    "language": "typescript/nodejs"
+  },
+  "sdk": {
+    "version": "17.0.2"
+  },
+  "profiles": {
+    "https": {
+      "applicationUrl": "https://aspire-ts-starter.dev.localhost:17256;http://aspire-ts-starter.dev.localhost:15010",
+      "environmentVariables": {
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "https://aspire-ts-starter.dev.localhost:21279",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "https://aspire-ts-starter.dev.localhost:22017"
+      }
+    },
+    "http": {
+      "applicationUrl": "http://aspire-ts-starter.dev.localhost:15010",
+      "environmentVariables": {
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "http://aspire-ts-starter.dev.localhost:19207",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "http://aspire-ts-starter.dev.localhost:20032",
+        "ASPIRE_ALLOW_UNSECURED_TRANSPORT": "true"
+      }
+    }
+  },
+  "packages": {
+    "Aspire.Hosting.JavaScript": "17.0.2"
+  }
+}

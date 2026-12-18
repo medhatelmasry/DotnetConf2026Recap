@@ -1,0 +1,11 @@
+on Linux:
+	printf '%s\n' 'Console.WriteLine("Hello from stdin");' | dotnet run –
+
+	%s prints the supplied string.
+	\n adds a newline.
+On Mac:
+	echo 'Console.WriteLine("Hello from stdin");' | dotnet run -
+
+On Windows:
+	echo Console.WriteLine("Hello from stdin"); | dotnet run -
+

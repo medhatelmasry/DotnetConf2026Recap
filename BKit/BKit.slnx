@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Server\BKit.Server.csproj" DefaultStartup="true" />
+  <Project Path="Client\BKit.Client.csproj" />
+  <Project Path="Shared\BKit.Shared.csproj" />
+</Solution>

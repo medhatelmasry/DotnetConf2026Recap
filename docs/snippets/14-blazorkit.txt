@@ -1,0 +1,5 @@
+dotnet new install Blazorkit.Application.Template
+dotnet new blazorkit-app -o NetBC.BlazorKit
+cd NetBC.BlazorKit
+
+Server=tcp:127.0.0.1,1444;Database=Oqtane-202612171959;UID=sa;PWD=SqlPassword!;TrustServerCertificate=True;

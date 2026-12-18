@@ -1,0 +1,17 @@
+using Microsoft.EntityFrameworkCore;
+using Oqtane.Modules;
+using Oqtane.Repository;
+using Oqtane.Repository.Databases.Interfaces;
+
+namespace BKit.Repository
+{
+    public class DatabaseContext : DBContextBase, ITransientService, IMultiDatabase
+    {
+        public virtual DbSet<Models.WeatherData> WeatherData { get; set; }
+
+        public DatabaseContext(IDBContextDependencies DBContextDependencies) : base(DBContextDependencies)
+        {
+            // ContextBase handles multi-tenant database connections
+        }
+    }
+}

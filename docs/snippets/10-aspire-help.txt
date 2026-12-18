@@ -1,0 +1,4 @@
+aspire init
+
+aspire new --help
+
